@@ -33,6 +33,7 @@ _______________________________________|_______________________________________
 |   Normal Confirmed Working Proxies   |      Normal Unconfirmed Proxies      |
 |                                      |         193.218.118.128:1080         |
 |                                      |          69.55.49.177:38182          |
+|                                      |          74.112.62.118:1080          |
 |                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
@@ -57,3 +58,4 @@ Normal-Speed Confirmed/Checked Proxies:
 Normal-Speed Unconfirmed/Unchecked Proxies:
 193.218.118.128:1080
 69.55.49.177:38182
+74.112.62.118:1080
