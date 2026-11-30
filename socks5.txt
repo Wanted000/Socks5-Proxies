@@ -13,11 +13,7 @@ Normal-Speed: These are proxies that have an average speed, so not slow but not 
 Proxies that MIGHT work for Snapchat:
 104.222.242.132:20000
 104.222.245.104:20000
-66.154.112.131:1080
 69.55.49.177:38182
-203.161.38.75:1080
-47.251.249.48:7777
-5.78.181.0:9052
 
 NEW FORMAT:
 _______________________________________|_______________________________________
