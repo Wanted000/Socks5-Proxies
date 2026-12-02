@@ -11,23 +11,25 @@ Normal-Speed: These are proxies that have an average speed, so not slow but not 
 (THIS IS AS FAST AS THEY GET, DON'T BE INSANELY IMPATIENT FOR A WEBSITE TO LOAD.)
 
 Proxies that MIGHT work for Snapchat:
-104.222.242.132:20000
 104.222.245.104:20000
 45.61.188.134:44499
+104.222.242.132:20000
+104.222.242.132:20167
+154.23.242.244:1080
 5.78.181.0:9052
 
 NEW FORMAT:
 _______________________________________|_______________________________________
 |    Fast Confirmed Working Proxies    |       Fast Unconfirmed Proxies       |
 |         104.222.242.132:20000        |          45.61.188.134:44499         |
-|         104.222.245.104:20000        |                                      |
-|                                      |                                      |
-|                                      |                                      |
+|         104.222.245.104:20000        |         104.222.242.132:20167        |
+|                                      |          154.23.242.244:1080         |
+|                                      |            5.78.181.0:9052           |
 |                                      |                                      |
 |--------------------------------------|--------------------------------------|
 _______________________________________|_______________________________________
 |   Normal Confirmed Working Proxies   |      Normal Unconfirmed Proxies      |
-|                                      |            5.78.181.0:9052           |
+|                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
@@ -43,8 +45,10 @@ Fast-Speed Confirmed/Checked Proxies (Best to use):
 
 Fast-Speed Unconfirmed/Unchecked Proxies (Still a high chance they will work)
 45.61.188.134:44499
+104.222.242.132:20167
+154.23.242.244:1080
+5.78.181.0:9052
 
 Normal-Speed Confirmed/Checked Proxies:
 
 Normal-Speed Unconfirmed/Unchecked Proxies:
-5.78.181.0:9052
