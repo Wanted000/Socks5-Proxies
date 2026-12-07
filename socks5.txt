@@ -14,8 +14,6 @@ Proxies that DO work for Snapchat:
 
 Proxies that MIGHT work for Snapchat:
 45.61.188.134:44499
-24.121.176.155:1080
-97.68.153.2:1080
 107.174.30.93:1080
 
 
@@ -23,7 +21,7 @@ NEW FORMAT:
 _______________________________________|_______________________________________
 |    Fast Confirmed Working Proxies    |       Fast Unconfirmed Proxies       |
 |          45.61.188.134:44499         |          24.121.176.155:1080         |
-|                                      |           97.68.153.2:1080           |
+|          107.174.30.93:1080          |           97.68.153.2:1080           |
 |                                      |         192.154.208.112:9000         |
 |                                      |                                      |
 |                                      |                                      |
@@ -31,17 +29,19 @@ _______________________________________|_______________________________________
 _______________________________________|_______________________________________
 |   Normal Confirmed Working Proxies   |      Normal Unconfirmed Proxies      |
 |                                      |          138.2.216.186:1080          |
-|                                      |          107.174.30.93:1080          |
+|                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
 |--------------------------------------|--------------------------------------|
+
 
 Normal Format:
 
 
 Fast-Speed Confirmed/Checked Proxies (Best to use):
 45.61.188.134:44499
+107.174.30.93:1080
 
 Fast-Speed Unconfirmed/Unchecked Proxies (Still a high chance they will work)
 24.121.176.155:1080
@@ -49,10 +49,9 @@ Fast-Speed Unconfirmed/Unchecked Proxies (Still a high chance they will work)
 192.154.208.112:9000
 
 
+
 Normal-Speed Confirmed/Checked Proxies:
 
 
 Normal-Speed Unconfirmed/Unchecked Proxies:
 138.2.216.186:1080
-107.174.30.93:1080
-
