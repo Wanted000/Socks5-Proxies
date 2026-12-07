@@ -31,7 +31,7 @@ _______________________________________|_______________________________________
 _______________________________________|_______________________________________
 |   Normal Confirmed Working Proxies   |      Normal Unconfirmed Proxies      |
 |                                      |          138.2.216.186:1080          |
-|                                      |                                      |
+|                                      |          107.174.30.93:1080          |
 |                                      |                                      |
 |                                      |                                      |
 |                                      |                                      |
@@ -54,3 +54,5 @@ Normal-Speed Confirmed/Checked Proxies:
 
 Normal-Speed Unconfirmed/Unchecked Proxies:
 138.2.216.186:1080
+107.174.30.93:1080
+
