@@ -14,11 +14,8 @@ Proxies that DO work for Snapchat:
 
 
 Proxies that MIGHT work for Snapchat:
-137.74.12.203:1080
-104.222.245.104:20167
 47.85.9.228:10800
-178.253.103.255:1080
-158.101.152.7:7890
+45.61.188.134:44499
 
 
 NEW FORMAT:
