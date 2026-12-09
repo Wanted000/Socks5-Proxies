@@ -12,9 +12,11 @@ Normal-Speed: These are proxies that have an average speed, so not slow but not 
 
 
 Proxies that MIGHT work for Snapchat:
-35.188.224.249:1080
+104.223.112.133:1080
+104.222.242.132:20119
 66.154.112.131:1080
-192.154.208.112:9000
+104.222.245.104:20003
+97.68.153.2:1080
 
 
 Fast-Speed Confirmed/Checked Proxies (Best to use):
@@ -23,11 +25,17 @@ Fast-Speed Confirmed/Checked Proxies (Best to use):
 
 Fast-Speed Unconfirmed/Unchecked Proxies (Still a high chance they will work)
 47.85.9.228:10800
-172.104.210.252:1080
-45.61.188.134:44499
-107.174.30.93:1080
-104.222.245.104:20055
-47.90.252.54:8080
+107.174.30.94:1080
+104.223.112.133:1080
+69.87.200.101:20106
+104.222.242.132:20119
+104.222.242.132:20083
+66.154.112.131:1080
+104.222.245.104:20036
+74.205.206.13:1080
+104.222.245.104:20003
+104.222.245.104:20106
+23.94.25.101:40001
 
 
 Normal-Speed Confirmed/Checked Proxies:
@@ -35,7 +43,8 @@ Normal-Speed Confirmed/Checked Proxies:
 
 
 Normal-Speed Unconfirmed/Unchecked Proxies:
+104.222.245.104:20000
+104.222.242.132:20012
+104.222.242.132:20003
+97.68.153.2:1080
 35.188.224.249:1080
-141.148.8.171:1080
-69.87.200.101:20124
-107.174.30.94:1080
