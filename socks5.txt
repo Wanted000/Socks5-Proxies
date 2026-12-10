@@ -19,11 +19,10 @@ Proxies that MIGHT work for Snapchat:
 
 
 Fast-Speed Confirmed/Checked Proxies (Best to use):
-
+69.87.200.101:20141
 
 
 Fast-Speed Unconfirmed/Unchecked Proxies (Still a high chance they will work)
-69.87.200.101:20141
 69.87.200.101:20058
 104.222.245.104:20083
 69.87.200.101:20127
